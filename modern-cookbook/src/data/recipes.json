@@ -1,0 +1,159 @@
+[
+    {
+      "slug": "airfryer-chicken",
+      "title": "Air Fryer Chicken",
+      "desc": "Crispy, juicy, and healthy chicken made easy in the air fryer.",
+      "image": "images/airfryer_cornflake_chicken.jpg",
+      "category": "Dinner",
+      "cookTime": "16 min",
+      "servings": 1,
+      "dateAdded": "2025-11-05",
+      "season": "All-Year",
+      "tags": ["chicken", "quick", "healthy", "air fryer"],
+      "ingredients": [
+        "1 chicken breast (thinly sliced)",
+        "1 egg (for coating)",
+        "⅔ cup crushed cornflakes",
+        "3 tbsp flour",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Preheat air fryer to 375°F (190°C).",
+        "Coat chicken in flour, then dip in egg, then coat with crushed cornflakes.",
+        "Spray lightly with oil and air fry for 17 minutes, flipping halfway through.",
+        "Serve with steamed veggies or salad for a full meal."
+      ]
+    },
+    {
+      "slug": "butternut-chickpeas",
+      "title": "Butternut Chickpeas",
+      "desc": "Roasted butternut squash and spiced chickpeas for a cozy, plant-based meal.",
+      "image": "images/butternut_chickpeas.jpg",
+      "category": "Dinner",
+      "cookTime": "30 min",
+      "servings": 2,
+      "dateAdded": "2025-11-05",
+      "season": "Fall",
+      "tags": ["vegetarian", "squash", "roasted", "protein", "cozy"],
+      "ingredients": [
+        "1 small butternut squash, peeled and diced",
+        "1 can chickpeas, drained and rinsed",
+        "1 tsp smoked paprika",
+        "2 tbsp olive oil",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Preheat oven to 400°F (200°C).",
+        "Toss squash and chickpeas with oil and spices on a baking sheet.",
+        "Roast for 25–30 minutes until golden and crispy.",
+        "Serve warm with tahini drizzle or over quinoa."
+      ]
+    },
+    {
+      "slug": "pumpkin-pizza",
+      "title": "Pumpkin Pizza",
+      "desc": "Savory pumpkin sauce and melted cheese make this fall pizza unforgettable.",
+      "image": "images/pumpkin_pizza.jpg",
+      "category": "Dinner",
+      "cookTime": "20 min",
+      "servings": 2,
+      "dateAdded": "2025-11-05",
+      "season": "Fall",
+      "tags": ["pizza", "pumpkin", "savory", "cozy", "vegetarian"],
+      "ingredients": [
+        "1 thin pizza crust",
+        "½ cup pumpkin puree",
+        "½ tsp garlic powder",
+        "½ cup mozzarella cheese",
+        "2 tbsp olive oil",
+        "Fresh sage leaves"
+      ],
+      "instructions": [
+        "Preheat oven to 425°F (220°C).",
+        "Spread pumpkin puree over crust and sprinkle with cheese and sage.",
+        "Bake for 15–20 minutes until golden.",
+        "Drizzle lightly with olive oil before serving."
+      ]
+    },
+    {
+      "slug": "chicken-meatloaf",
+      "title": "Chicken Meatloaf",
+      "desc": "Lean and flavorful, this chicken meatloaf is both hearty and healthy.",
+      "image": "images/chicken_meatloaf.jpg",
+      "category": "Dinner",
+      "cookTime": "45 min",
+      "servings": 4,
+      "dateAdded": "2025-11-05",
+      "season": "Fall",
+      "tags": ["chicken", "comfort food", "protein", "meal prep"],
+      "ingredients": [
+        "1 lb ground chicken",
+        "1 egg",
+        "½ cup breadcrumbs",
+        "¼ cup ketchup",
+        "1 tsp onion powder",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Preheat oven to 375°F (190°C).",
+        "Combine all ingredients in a bowl and mix until combined.",
+        "Form into a loaf shape and bake for 40–45 minutes.",
+        "Brush with ketchup glaze in the last 10 minutes."
+      ]
+    },
+    {
+      "slug": "marry-me-gnocchi-soup",
+      "title": "Marry Me Gnocchi Soup",
+      "desc": "Creamy, comforting soup with gnocchi, sun-dried tomatoes, and spinach.",
+      "image": "images/marry_me_gnocchi_soup.jpg",
+      "category": "Dinner",
+      "cookTime": "25 min",
+      "servings": 3,
+      "dateAdded": "2025-11-05",
+      "season": "Fall",
+      "tags": ["soup", "creamy", "cozy", "italian", "gnocchi"],
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 cup gnocchi",
+        "2 cups chicken broth",
+        "½ cup sun-dried tomatoes",
+        "1 cup spinach",
+        "½ cup cream",
+        "Salt, pepper, and garlic to taste"
+      ],
+      "instructions": [
+        "Heat oil in a pot and sauté garlic.",
+        "Add broth, cream, and sun-dried tomatoes; bring to a simmer.",
+        "Stir in gnocchi and cook 4–5 minutes.",
+        "Add spinach just before serving and season to taste."
+      ]
+    },
+    {
+      "slug": "pumpkin-cake",
+      "title": "Pumpkin Cake",
+      "desc": "Soft, spiced, and topped with light frosting — the essence of autumn.",
+      "image": "images/pumpkin_cake.jpg",
+      "category": "Dessert",
+      "cookTime": "35 min",
+      "servings": 6,
+      "dateAdded": "2025-11-05",
+      "season": "Fall",
+      "tags": ["dessert", "baking", "pumpkin", "sweet", "fall"],
+      "ingredients": [
+        "1 cup pumpkin puree",
+        "1 cup flour",
+        "½ cup sugar",
+        "1 egg",
+        "½ tsp cinnamon",
+        "¼ tsp nutmeg",
+        "1 tsp baking powder"
+      ],
+      "instructions": [
+        "Preheat oven to 350°F (175°C).",
+        "Mix all ingredients until smooth.",
+        "Pour into a greased pan and bake for 30–35 minutes.",
+        "Cool completely before frosting or dusting with powdered sugar."
+      ]
+    }
+  ]
+  
